@@ -58,7 +58,7 @@ msgstr "Contêineres"
 
 #: extension.js:103
 msgid "Force Quit App"
-msgstr "Forçar Encerramento do aplicativo"
+msgstr "Forçar Encerramento do Aplicativo"
 
 #: extension.js:108
 msgid "Sleep"
@@ -74,11 +74,11 @@ msgstr "Desligar..."
 
 #: extension.js:114 extension.js:119
 msgid "Lock Screen"
-msgstr "Tela de Bloqueio"
+msgstr "Bloquear Tela"
 
 #: extension.js:116
 msgid "Log Out..."
-msgstr "Sair..."
+msgstr "Encerrar Sessão..."
 
 #: PrefsLib/adw.js:36
 msgid "Icon"
@@ -102,7 +102,7 @@ msgstr "Tamanho do Ícone"
 
 #: PrefsLib/adw.js:156
 msgid "Use Custom Icon"
-msgstr "Use um Ícone Personalizado"
+msgstr "Usar Ícone Personalizado"
 
 #: PrefsLib/adw.js:170
 msgid "Selected Icon"
@@ -122,7 +122,7 @@ msgstr "Alterar Padrões"
 
 #: PrefsLib/adw.js:242
 msgid "Show/Hide Options"
-msgstr "Mostrar/Esconder Opções"
+msgstr "Mostrar/Ocultar Opções"
 
 #: PrefsLib/adw.js:246
 msgid "Top Panel Options"
@@ -134,15 +134,15 @@ msgstr "Tipo do Clique do Ícone para Abrir Atividades"
 
 #: PrefsLib/adw.js:260
 msgid "Left Click "
-msgstr "Clique da Esquerda"
+msgstr "Clique Esquerdo"
 
 #: PrefsLib/adw.js:261
 msgid "Middle Click "
-msgstr "Clique do Meio "
+msgstr "Clique do Meio"
 
 #: PrefsLib/adw.js:262
 msgid "Right Click "
-msgstr "Clique da Direita "
+msgstr "Clique Direito"
 
 #: PrefsLib/adw.js:275
 msgid "Preferred Extensions Application"
@@ -162,15 +162,15 @@ msgstr "Ativar Opções de Energia"
 
 #: PrefsLib/adw.js:365
 msgid "Hide Force Quit option"
-msgstr "Ocultar Opção de Forçar Saída"
+msgstr "Ocultar Opção de Forçar Encerramento"
 
 #: PrefsLib/adw.js:382
 msgid "Show Lock Screen option"
-msgstr "Mostrar Opção da Tela de Bloqueio"
+msgstr "Mostrar Opção de Bloquear Tela"
 
 #: PrefsLib/adw.js:398
 msgid "Hide Software Centre option"
-msgstr "Esconder Opção do Centro de Software"
+msgstr "Ocultar Opção do Centro de Software"
 
 #: PrefsLib/adw.js:414
 msgid "Show Activities Button"
@@ -214,12 +214,12 @@ msgstr "Contribuidores"
 
 #: PrefsLib/adw.js:583
 msgid "This program comes with absolutely no warranty."
-msgstr "Esse programa não acompanha nenhuma garantia"
+msgstr "Este programa vem sem nenhuma garantia."
 
 #: PrefsLib/adw.js:584
 #, javascript-format
 msgid "See the %sGNU General Public License, version 2 or later%s for details."
-msgstr "Veja a Licença Pública Geral %sGNU, versão 2 ou posterior%s para obter detalhes"
+msgstr "Veja a %sLicença Pública Geral GNU, versão 2 ou posterior%s para mais detalhes."
 
 #~ msgid "App Grid"
 #~ msgstr "Grade de Aplicativos"
